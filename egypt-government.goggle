@@ -1,0 +1,111 @@
+! name: Egypt Government
+! description: Exclusively ranks official Egypt government websites
+! public: true
+! author: Gov Glance Foundation
+! version: 1.0
+! homepage: https://github.com/govglancefoundation/gov-goggles
+! license: CC0
+! generated: 2025-08-24 14:12:38
+! total_domains: 97
+
+! Discard all domains except those explicitly boosted below
+$discard
+
+! Egypt Government domains
+$boost,site=alexandria.gov.eg
+$boost,site=asrt.sci.eg
+$boost,site=assiut.gov.eg
+$boost,site=aswan.gov.eg
+$boost,site=awqaf.gov.eg
+$boost,site=beheira.gov.eg
+$boost,site=beni-suef.gov.eg
+$boost,site=cabinet.gov.eg
+$boost,site=cairo.gov.eg
+$boost,site=capmas.gov.eg
+$boost,site=cbe.org.eg
+$boost,site=censusinfo.capmas.gov.eg
+$boost,site=civilaviation.gov.eg
+$boost,site=culture.gov.eg
+$boost,site=customs.gov.eg
+$boost,site=dakahliya.gov.eg
+$boost,site=damietta.gov.eg
+$boost,site=digital.gov.eg
+$boost,site=eca.org.eg
+$boost,site=eeaa.gov.eg
+$boost,site=eehc.gov.eg
+$boost,site=egx.com.eg
+$boost,site=egymonuments.gov.eg
+$boost,site=egypt.gov.eg
+$boost,site=egypt.opendataforafrica.org
+$boost,site=egyptpost.org
+$boost,site=emigration.gov.eg
+$boost,site=emoves.moi.gov.eg
+$boost,site=eos.org.eg
+$boost,site=errada.gov.eg
+$boost,site=eta.gov.eg
+$boost,site=faiyum.gov.eg
+$boost,site=fra.gov.eg
+$boost,site=gafi.gov.eg
+$boost,site=gharbia.gov.eg
+$boost,site=giza.gov.eg
+$boost,site=goeic.gov.eg
+$boost,site=healthcode.mohp.gov.eg
+$boost,site=investinegypt.gov.eg
+$boost,site=investment.gov.eg
+$boost,site=invoicing.eta.gov.eg
+$boost,site=ismailia.gov.eg
+$boost,site=kafr-el-sheikh.gov.eg
+$boost,site=luxor.gov.eg
+$boost,site=malr.gov.eg
+$boost,site=manpower.gov.eg
+$boost,site=matrouh.gov.eg
+$boost,site=mcit.gov.eg
+$boost,site=mfa.gov.eg
+$boost,site=mhuuc.gov.eg
+$boost,site=military.gov.eg
+$boost,site=minya.gov.eg
+$boost,site=mld.gov.eg
+$boost,site=mod.gov.eg
+$boost,site=moe.gov.eg
+$boost,site=moere.gov.eg
+$boost,site=mof.gov.eg
+$boost,site=mohesr.gov.eg
+$boost,site=mohp.gov.eg
+$boost,site=moi.gov.eg
+$boost,site=moic.gov.eg
+$boost,site=moj.gov.eg
+$boost,site=monufia.gov.eg
+$boost,site=moss.gov.eg
+$boost,site=mot.gov.eg
+$boost,site=mped.gov.eg
+$boost,site=mtc.edu.eg
+$boost,site=mti.gov.eg
+$boost,site=mwri.gov.eg
+$boost,site=nafeza.gov.eg
+$boost,site=naqaae.eg
+$boost,site=new-valley.gov.eg
+$boost,site=nfsa.gov.eg
+$boost,site=north-sinai.gov.eg
+$boost,site=nosi.gov.eg
+$boost,site=parliament.gov.eg
+$boost,site=petroleum.gov.eg
+$boost,site=portal.moe.gov.eg
+$boost,site=portal.mohesr.gov.eg
+$boost,site=portsaid.gov.eg
+$boost,site=presidency.eg
+$boost,site=qalyubia.gov.eg
+$boost,site=qena.gov.eg
+$boost,site=red-sea.gov.eg
+$boost,site=sadatacademy.edu.eg
+$boost,site=scu.eg
+$boost,site=sdk.invoicing.eta.gov.eg
+$boost,site=sharqia.gov.eg
+$boost,site=sis.gov.eg
+$boost,site=sohag.gov.eg
+$boost,site=south-sinai.gov.eg
+$boost,site=study-in-egypt.gov.eg
+$boost,site=suez.gov.eg
+$boost,site=tra.gov.eg
+$boost,site=visa2egypt.gov.eg
+$boost,site=visitegypt.gov.eg
+$boost,site=youth.gov.eg

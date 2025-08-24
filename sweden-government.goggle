@@ -1,0 +1,14 @@
+! name: Sweden Government
+! description: Exclusively ranks official Sweden government websites
+! public: true
+! author: Gov Glance Foundation
+! version: 1.0
+! homepage: https://github.com/govglancefoundation/gov-goggles
+! license: CC0
+! generated: 2025-08-24 14:12:38
+! total_domains: 0
+
+! Discard all domains except those explicitly boosted below
+$discard
+
+! Sweden Government domains

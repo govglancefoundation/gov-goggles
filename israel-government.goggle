@@ -1,0 +1,89 @@
+! name: Israel Government
+! description: Exclusively ranks official Israel government websites
+! public: true
+! author: Gov Glance Foundation
+! version: 1.0
+! homepage: https://github.com/govglancefoundation/gov-goggles
+! license: CC0
+! generated: 2025-08-24 14:12:38
+! total_domains: 75
+
+! Discard all domains except those explicitly boosted below
+$discard
+
+! Israel Government domains
+$boost,site=academy.ac.il
+$boost,site=adssc.org
+$boost,site=agri.gov.il
+$boost,site=amidar.co.il
+$boost,site=antitrust.gov.il
+$boost,site=ariel.ac.il
+$boost,site=ashdodport.co.il
+$boost,site=ayalonhw.co.il
+$boost,site=beer-sheva.muni.il
+$boost,site=bgu.ac.il
+$boost,site=biu.ac.il
+$boost,site=boi.org.il
+$boost,site=btl.gov.il
+$boost,site=cbs.gov.il
+$boost,site=che.org.il
+$boost,site=economy.gov.il
+$boost,site=edu.gov.il
+$boost,site=eilatport.co.il
+$boost,site=english.mod.gov.il
+$boost,site=exportctrl.mod.gov.il
+$boost,site=golan.org.il
+$boost,site=gov.il
+$boost,site=gsi.gov.il
+$boost,site=haifa.ac.il
+$boost,site=health.gov.il
+$boost,site=hozeisrael.co.il
+$boost,site=huji.ac.il
+$boost,site=iai.co.il
+$boost,site=idf.il
+$boost,site=iec.co.il
+$boost,site=imj.org.il
+$boost,site=ingl.co.il
+$boost,site=iolr.org.il
+$boost,site=iroads.co.il
+$boost,site=isa.gov.il
+$boost,site=israelpost.co.il
+$boost,site=israports.co.il
+$boost,site=jerusalem.muni.il
+$boost,site=kan.org.il
+$boost,site=knesset.gov.il
+$boost,site=land.gov.il
+$boost,site=main.knesset.gov.il
+$boost,site=masham.org.il
+$boost,site=mda.gov.il
+$boost,site=mekorot.co.il
+$boost,site=mevaker.gov.il
+$boost,site=mfa.gov.il
+$boost,site=migal.org.il
+$boost,site=moag.gov.il
+$boost,site=mod.gov.il
+$boost,site=mof.gov.il
+$boost,site=moia.gov.il
+$boost,site=moin.gov.il
+$boost,site=mossad.gov.il
+$boost,site=ncsc.co.il
+$boost,site=nli.org.il
+$boost,site=nta.co.il
+$boost,site=openu.ac.il
+$boost,site=oref.org.il
+$boost,site=pei.co.il
+$boost,site=petah-tikva.muni.il
+$boost,site=police.gov.il
+$boost,site=president.gov.il
+$boost,site=rafael.co.il
+$boost,site=rail.co.il
+$boost,site=rishonlezion.muni.il
+$boost,site=supreme.court.gov.il
+$boost,site=sviva.gov.il
+$boost,site=taasuka.gov.il
+$boost,site=tau.ac.il
+$boost,site=taxes.gov.il
+$boost,site=technion.ac.il
+$boost,site=tel-aviv.gov.il
+$boost,site=weizmann.ac.il
+$boost,site=yadvashem.org

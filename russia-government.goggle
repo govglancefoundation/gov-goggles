@@ -1,0 +1,114 @@
+! name: Russia Government
+! description: Exclusively ranks official Russia government websites
+! public: true
+! author: Gov Glance Foundation
+! version: 1.0
+! homepage: https://github.com/govglancefoundation/gov-goggles
+! license: CC0
+! generated: 2025-08-24 14:12:38
+! total_domains: 100
+
+! Discard all domains except those explicitly boosted below
+$discard
+
+! Russia Government domains
+$boost,site=admhmao.ru
+$boost,site=admoblkaluga.ru
+$boost,site=admtyumen.ru
+$boost,site=aeroflot.ru
+$boost,site=amur-gov.ru
+$boost,site=avo.ru
+$boost,site=bmstu.ru
+$boost,site=company.rt.ru
+$boost,site=council.gov.ru
+$boost,site=culture.gov.ru
+$boost,site=customs.gov.ru
+$boost,site=digital.gov.ru
+$boost,site=duma.gov.ru
+$boost,site=dvinaland.ru
+$boost,site=economy.gov.ru
+$boost,site=edu.gov.ru
+$boost,site=egov-buryatia.ru
+$boost,site=en.fssp.gov.ru
+$boost,site=en.kremlin.ru
+$boost,site=eng.cap.ru
+$boost,site=epp.genproc.gov.ru
+$boost,site=fas.gov.ru
+$boost,site=fsin.gov.ru
+$boost,site=gazprom.com
+$boost,site=gazprombank.ru
+$boost,site=glavarb.ru
+$boost,site=gov-murman.ru
+$boost,site=gov.karelia.ru
+$boost,site=gov.spb.ru
+$boost,site=government.ru
+$boost,site=hse.ru
+$boost,site=kamchatka.gov.ru
+$boost,site=khv.gov.ru
+$boost,site=kpfu.ru
+$boost,site=krasnodar.ru
+$boost,site=kremlin.ru
+$boost,site=krskstate.ru
+$boost,site=ksrf.ru
+$boost,site=kurganobl.ru
+$boost,site=lenobl.ru
+$boost,site=mchs.gov.ru
+$boost,site=mcx.gov.ru
+$boost,site=mephi.ru
+$boost,site=mgimo.ru
+$boost,site=mid.ru
+$boost,site=midural.ru
+$boost,site=mil.ru
+$boost,site=minenergo.gov.ru
+$boost,site=minfin.gov.ru
+$boost,site=minjust.gov.ru
+$boost,site=minobrnauki.gov.ru
+$boost,site=minpromtorg.gov.ru
+$boost,site=minsport.gov.ru
+$boost,site=minstroyrf.gov.ru
+$boost,site=mintrans.gov.ru
+$boost,site=mintrud.gov.ru
+$boost,site=minvostokrazvitia.gov.ru
+$boost,site=minzdrav.gov.ru
+$boost,site=mipt.ru
+$boost,site=mnr.gov.ru
+$boost,site=mos.ru
+$boost,site=mosreg.ru
+$boost,site=msu.ru
+$boost,site=mvd.ru
+$boost,site=nalog.gov.ru
+$boost,site=nrcki.ru
+$boost,site=nso.ru
+$boost,site=ranepa.ru
+$boost,site=ras.ru
+$boost,site=rkn.gov.ru
+$boost,site=rosatom.ru
+$boost,site=roscosmos.ru
+$boost,site=rosguard.gov.ru
+$boost,site=rosneft.com
+$boost,site=rospatent.gov.ru
+$boost,site=rospotrebnadzor.ru
+$boost,site=rosreestr.gov.ru
+$boost,site=rosrezerv.gov.ru
+$boost,site=rostec.ru
+$boost,site=rostov-gorod.ru
+$boost,site=rpn.gov.ru
+$boost,site=rudn.ru
+$boost,site=rzd.ru
+$boost,site=sakha.gov.ru
+$boost,site=saratov.gov.ru
+$boost,site=sberbank.com
+$boost,site=skoltech.ru
+$boost,site=sledcom.ru
+$boost,site=spbu.ru
+$boost,site=sudrf.ru
+$boost,site=tatarstan.ru
+$boost,site=transneft.ru
+$boost,site=tula.ru
+$boost,site=uacrussia.ru
+$boost,site=urfu.ru
+$boost,site=veb.ru
+$boost,site=vsrf.ru
+$boost,site=vtb.com
+$boost,site=xn--80atapud1a.xn--p1ai
+$boost,site=yanao.ru

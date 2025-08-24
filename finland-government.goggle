@@ -1,0 +1,58 @@
+! name: Finland Government
+! description: Exclusively ranks official Finland government websites
+! public: true
+! author: Gov Glance Foundation
+! version: 1.0
+! homepage: https://github.com/govglancefoundation/gov-goggles
+! license: CC0
+! generated: 2025-08-24 14:12:38
+! total_domains: 44
+
+! Discard all domains except those explicitly boosted below
+$discard
+
+! Finland Government domains
+$boost,site=avi.fi
+$boost,site=defmin.fi
+$boost,site=dvv.fi
+$boost,site=espoo.fi
+$boost,site=hameenlinna.fi
+$boost,site=hel.fi
+$boost,site=intermin.fi
+$boost,site=joensuu.fi
+$boost,site=jyvaskyla.fi
+$boost,site=kotka.fi
+$boost,site=kouvola.fi
+$boost,site=kuopio.fi
+$boost,site=lahti.fi
+$boost,site=lappeenranta.fi
+$boost,site=lvm.fi
+$boost,site=migri.fi
+$boost,site=mikkeli.fi
+$boost,site=mmm.fi
+$boost,site=oikeusministerio.fi
+$boost,site=okm.fi
+$boost,site=ouka.fi
+$boost,site=palkeet.fi
+$boost,site=pori.fi
+$boost,site=raja.fi
+$boost,site=rovaniemi.fi
+$boost,site=rvv.fi
+$boost,site=salo.fi
+$boost,site=seinajoki.fi
+$boost,site=stat.fi
+$boost,site=stm.fi
+$boost,site=tampere.fi
+$boost,site=tem.fi
+$boost,site=tulli.fi
+$boost,site=turku.fi
+$boost,site=um.fi
+$boost,site=vaasa.fi
+$boost,site=valtiokonttori.fi
+$boost,site=valtori.fi
+$boost,site=vantaa.fi
+$boost,site=vatt.fi
+$boost,site=vero.fi
+$boost,site=vm.fi
+$boost,site=vnk.fi
+$boost,site=ym.fi

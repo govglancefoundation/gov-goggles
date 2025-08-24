@@ -1,0 +1,116 @@
+! name: Malaysia Government
+! description: Exclusively ranks official Malaysia government websites
+! public: true
+! author: Gov Glance Foundation
+! version: 1.0
+! homepage: https://github.com/govglancefoundation/gov-goggles
+! license: CC0
+! generated: 2025-08-24 14:12:38
+! total_domains: 102
+
+! Discard all domains except those explicitly boosted below
+$discard
+
+! Malaysia Government domains
+$boost,site=agc.gov.my
+$boost,site=airforce.mil.my
+$boost,site=arkib.gov.my
+$boost,site=bnm.gov.my
+$boost,site=bomba.gov.my
+$boost,site=civildefence.gov.my
+$boost,site=customs.gov.my
+$boost,site=data.gov.my
+$boost,site=dbkl.gov.my
+$boost,site=digital.gov.my
+$boost,site=dosm.gov.my
+$boost,site=epu.gov.my
+$boost,site=hasil.gov.my
+$boost,site=imi.gov.my
+$boost,site=investinpahang.gov.my
+$boost,site=investjohor.gov.my
+$boost,site=istananegara.gov.my
+$boost,site=jac.gov.my
+$boost,site=johor.gov.my
+$boost,site=johornationalparks.gov.my
+$boost,site=jpm.gov.my
+$boost,site=jpn.gov.my
+$boost,site=jwp.gov.my
+$boost,site=kbs.gov.my
+$boost,site=kedah.gov.my
+$boost,site=kehakiman.gov.my
+$boost,site=kelantan.gov.my
+$boost,site=kkr.gov.my
+$boost,site=kln.gov.my
+$boost,site=koko.gov.my
+$boost,site=kpdn.gov.my
+$boost,site=kpk.gov.my
+$boost,site=kpkm.gov.my
+$boost,site=kpkt.gov.my
+$boost,site=kpwkm.gov.my
+$boost,site=kuskop.gov.my
+$boost,site=kwp.gov.my
+$boost,site=kwsp.gov.my
+$boost,site=labuan.gov.my
+$boost,site=lawnet.sarawak.gov.my
+$boost,site=lgm.gov.my
+$boost,site=mafhq.mil.my
+$boost,site=mafsc.my
+$boost,site=malaysia.gov.my
+$boost,site=mampu.gov.my
+$boost,site=matrade.gov.my
+$boost,site=mbdk.gov.my
+$boost,site=mbi.gov.my
+$boost,site=mbmb.gov.my
+$boost,site=mbs.gov.my
+$boost,site=mdi.gov.my
+$boost,site=melaka.gov.my
+$boost,site=mestecc.gov.my
+$boost,site=miti.gov.my
+$boost,site=mkn.gov.my
+$boost,site=mmea.gov.my
+$boost,site=mod.gov.my
+$boost,site=moe.gov.my
+$boost,site=mof.gov.my
+$boost,site=moh.gov.my
+$boost,site=moha.gov.my
+$boost,site=mohe.gov.my
+$boost,site=mohr.gov.my
+$boost,site=mot.gov.my
+$boost,site=motac.gov.my
+$boost,site=mpag.gov.my
+$boost,site=mpob.gov.my
+$boost,site=muftiwp.gov.my
+$boost,site=mygov.gov.my
+$boost,site=myipo.gov.my
+$boost,site=nacsa.gov.my
+$boost,site=navy.mil.my
+$boost,site=nrecc.gov.my
+$boost,site=ns.gov.my
+$boost,site=pahang.gov.my
+$boost,site=parlimen.gov.my
+$boost,site=pbt.kedah.gov.my
+$boost,site=penang.gov.my
+$boost,site=penangport.gov.my
+$boost,site=perak.gov.my
+$boost,site=perpaduan.gov.my
+$boost,site=petra.gov.my
+$boost,site=pmo.gov.my
+$boost,site=putrajaya.gov.my
+$boost,site=rmp.gov.my
+$boost,site=rurallink.gov.my
+$boost,site=sabah.gov.my
+$boost,site=sagc.sabah.gov.my
+$boost,site=sarawak.gov.my
+$boost,site=sc.com.my
+$boost,site=selangor.gov.my
+$boost,site=skmm.gov.my
+$boost,site=sma.gov.my
+$boost,site=smecorp.gov.my
+$boost,site=spab.gov.my
+$boost,site=spr.gov.my
+$boost,site=sprm.gov.my
+$boost,site=st.gov.my
+$boost,site=suhakam.org.my
+$boost,site=terengganu.gov.my
+$boost,site=treasury.gov.my
+$boost,site=www2.imi.gov.my

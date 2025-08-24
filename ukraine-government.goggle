@@ -1,0 +1,110 @@
+! name: Ukraine Government
+! description: Exclusively ranks official Ukraine government websites
+! public: true
+! author: Gov Glance Foundation
+! version: 1.0
+! homepage: https://github.com/govglancefoundation/gov-goggles
+! license: CC0
+! generated: 2025-08-24 14:12:38
+! total_domains: 96
+
+! Discard all domains except those explicitly boosted below
+$discard
+
+! Ukraine Government domains
+$boost,site=adm-km.gov.ua
+$boost,site=adm.dp.gov.ua
+$boost,site=amcu.gov.ua
+$boost,site=bank.gov.ua
+$boost,site=bukoda.gov.ua
+$boost,site=carpathia.gov.ua
+$boost,site=ccu.gov.ua
+$boost,site=cg.gov.ua
+$boost,site=city-adm.lviv.ua
+$boost,site=ck-oda.gov.ua
+$boost,site=court.gov.ua
+$boost,site=customs.gov.ua
+$boost,site=cvk.gov.ua
+$boost,site=dbr.gov.ua
+$boost,site=dmsu.gov.ua
+$boost,site=dn.gov.ua
+$boost,site=dpsu.gov.ua
+$boost,site=dsns.gov.ua
+$boost,site=energoatom.com.ua
+$boost,site=fiu.gov.ua
+$boost,site=gp.gov.ua
+$boost,site=hcj.gov.ua
+$boost,site=if.gov.ua
+$boost,site=kharkivoda.gov.ua
+$boost,site=khoda.gov.ua
+$boost,site=kmr.gov.ua
+$boost,site=kmu.gov.ua
+$boost,site=knu.ua
+$boost,site=koda.gov.ua
+$boost,site=kpi.ua
+$boost,site=kr-admin.gov.ua
+$boost,site=kyivcity.gov.ua
+$boost,site=loda.gov.ua
+$boost,site=loga.gov.ua
+$boost,site=mcsc.gov.ua
+$boost,site=me.gov.ua
+$boost,site=mepr.gov.ua
+$boost,site=mev.gov.ua
+$boost,site=mfa.gov.ua
+$boost,site=minagro.gov.ua
+$boost,site=minjust.gov.ua
+$boost,site=minre.gov.ua
+$boost,site=minregion.gov.ua
+$boost,site=mk.gov.ua
+$boost,site=mkip.gov.ua
+$boost,site=mms.gov.ua
+$boost,site=mod.gov.ua
+$boost,site=mof.gov.ua
+$boost,site=mon.gov.ua
+$boost,site=mova-ombudsman.gov.ua
+$boost,site=moz.gov.ua
+$boost,site=msp.gov.ua
+$boost,site=mspu.gov.ua
+$boost,site=mtu.gov.ua
+$boost,site=mva.gov.ua
+$boost,site=mvs.gov.ua
+$boost,site=nabu.gov.ua
+$boost,site=naftogaz.com
+$boost,site=nas.gov.ua
+$boost,site=nazk.gov.ua
+$boost,site=nerc.gov.ua
+$boost,site=ngu.gov.ua
+$boost,site=nipo.gov.ua
+$boost,site=nkau.gov.ua
+$boost,site=npu.gov.ua
+$boost,site=nubip.edu.ua
+$boost,site=oda.od.gov.ua
+$boost,site=oda.te.gov.ua
+$boost,site=oda.zht.gov.ua
+$boost,site=ombudsman.gov.ua
+$boost,site=poda.gov.ua
+$boost,site=president.gov.ua
+$boost,site=rada.gov.ua
+$boost,site=rnbo.gov.ua
+$boost,site=ror.gov.ua
+$boost,site=rsu.gov.ua
+$boost,site=sm.gov.ua
+$boost,site=snriu.gov.ua
+$boost,site=spfu.gov.ua
+$boost,site=ssu.gov.ua
+$boost,site=stat.gov.ua
+$boost,site=szru.gov.ua
+$boost,site=tax.gov.ua
+$boost,site=thedigital.gov.ua
+$boost,site=tsoua.com
+$boost,site=u24.gov.ua
+$boost,site=ua.energy
+$boost,site=ukma.edu.ua
+$boost,site=ukrposhta.ua
+$boost,site=ukrstat.gov.ua
+$boost,site=uspa.gov.ua
+$boost,site=uz.gov.ua
+$boost,site=vin.gov.ua
+$boost,site=vkksu.gov.ua
+$boost,site=voladm.gov.ua
+$boost,site=zoda.gov.ua

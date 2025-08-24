@@ -1,0 +1,77 @@
+! name: Spain Government
+! description: Exclusively ranks official Spain government websites
+! public: true
+! author: Gov Glance Foundation
+! version: 1.0
+! homepage: https://github.com/govglancefoundation/gov-goggles
+! license: CC0
+! generated: 2025-08-24 14:12:38
+! total_domains: 63
+
+! Discard all domains except those explicitly boosted below
+$discard
+
+! Spain Government domains
+$boost,site=administracion.gob.es
+$boost,site=aeat.es
+$boost,site=aemps.es
+$boost,site=aepd.es
+$boost,site=andalucia.es
+$boost,site=aragon.es
+$boost,site=asturias.es
+$boost,site=bde.es
+$boost,site=boe.es
+$boost,site=caib.es
+$boost,site=cantabria.es
+$boost,site=carm.es
+$boost,site=castillalamancha.es
+$boost,site=ceuta.es
+$boost,site=cgpj.es
+$boost,site=ciencia.gob.es
+$boost,site=cnmc.es
+$boost,site=cnmv.es
+$boost,site=congreso.es
+$boost,site=cultura.gob.es
+$boost,site=defensa.gob.es
+$boost,site=defensordelcordoba.es
+$boost,site=derechossociales.gob.es
+$boost,site=educacion.gob.es
+$boost,site=euskadi.eus
+$boost,site=exteriores.gob.es
+$boost,site=extremadura.es
+$boost,site=fiscalia.es
+$boost,site=gencat.cat
+$boost,site=gobiernodecanarias.org
+$boost,site=guardia-civil.es
+$boost,site=gva.es
+$boost,site=igualdad.gob.es
+$boost,site=inclusion.gob.es
+$boost,site=ine.es
+$boost,site=interior.gob.es
+$boost,site=jcyl.es
+$boost,site=justicia.gob.es
+$boost,site=lamoncloa.gob.es
+$boost,site=madrid.org
+$boost,site=mapa.gob.es
+$boost,site=melilla.es
+$boost,site=mineco.gob.es
+$boost,site=minhafp.gob.es
+$boost,site=mintur.gob.es
+$boost,site=miteco.gob.es
+$boost,site=mites.gob.es
+$boost,site=mpr.gob.es
+$boost,site=navarra.es
+$boost,site=policia.es
+$boost,site=politicaterritorial.gob.es
+$boost,site=riojasalud.es
+$boost,site=rtve.es
+$boost,site=sanidad.gob.es
+$boost,site=seg-social.es
+$boost,site=senado.es
+$boost,site=sepe.es
+$boost,site=transportes.gob.es
+$boost,site=tribunalconstitucional.es
+$boost,site=tribunaldecuentas.es
+$boost,site=tribunalsupremo.es
+$boost,site=vivienda.gob.es
+$boost,site=xunta.gal

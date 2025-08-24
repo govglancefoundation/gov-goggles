@@ -1,0 +1,39 @@
+! name: Portugal Government
+! description: Exclusively ranks official Portugal government websites
+! public: true
+! author: Gov Glance Foundation
+! version: 1.0
+! homepage: https://github.com/govglancefoundation/gov-goggles
+! license: CC0
+! generated: 2025-08-24 14:12:38
+! total_domains: 25
+
+! Discard all domains except those explicitly boosted below
+$discard
+
+! Portugal Government domains
+$boost,site=cascais.pt
+$boost,site=cm-almada.pt
+$boost,site=cm-braga.pt
+$boost,site=cm-coimbra.pt
+$boost,site=cm-evora.pt
+$boost,site=cm-faro.pt
+$boost,site=cm-funchal.pt
+$boost,site=cm-lisboa.pt
+$boost,site=cm-maia.pt
+$boost,site=cm-pontadelgada.pt
+$boost,site=cm-porto.pt
+$boost,site=cm-sintra.pt
+$boost,site=consultalex.gov.pt
+$boost,site=dgs.pt
+$boost,site=gov.pt
+$boost,site=ine.pt
+$boost,site=justica.gov.pt
+$boost,site=parlamento.pt
+$boost,site=portaldascomunidades.mne.gov.pt
+$boost,site=portaldasfinancas.gov.pt
+$boost,site=portaldiplomatico.mne.gov.pt
+$boost,site=portugal.gov.pt
+$boost,site=presidencia.pt
+$boost,site=seg-social.pt
+$boost,site=sns.gov.pt

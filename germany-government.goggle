@@ -1,0 +1,92 @@
+! name: Germany Government
+! description: Exclusively ranks official Germany government websites
+! public: true
+! author: Gov Glance Foundation
+! version: 1.0
+! homepage: https://github.com/govglancefoundation/gov-goggles
+! license: CC0
+! generated: 2025-08-24 14:12:38
+! total_domains: 78
+
+! Discard all domains except those explicitly boosted below
+$discard
+
+! Germany Government domains
+$boost,site=arbeitsagentur.de
+$boost,site=auswaertiges-amt.de
+$boost,site=baden-wuerttemberg.de
+$boost,site=bafa.de
+$boost,site=bafin.de
+$boost,site=bam.de
+$boost,site=bamf.de
+$boost,site=bast.de
+$boost,site=bayern.de
+$boost,site=bbk.bund.de
+$boost,site=berlin.de
+$boost,site=bfdi.bund.de
+$boost,site=bfn.de
+$boost,site=bfr.bund.de
+$boost,site=bfs.de
+$boost,site=bgr.bund.de
+$boost,site=bka.de
+$boost,site=ble.de
+$boost,site=bmas.de
+$boost,site=bmbf.de
+$boost,site=bmds.bund.de
+$boost,site=bmdv.bund.de
+$boost,site=bmi.bund.de
+$boost,site=bmjv.de
+$boost,site=bmleh.de
+$boost,site=bmuv.de
+$boost,site=bmvg.de
+$boost,site=bmwsb.bund.de
+$boost,site=bmz.de
+$boost,site=bnd.bund.de
+$boost,site=brandenburg.de
+$boost,site=bremen.de
+$boost,site=bsg.bund.de
+$boost,site=bsh.de
+$boost,site=bsi.bund.de
+$boost,site=bundesarbeitsgericht.de
+$boost,site=bundesarchiv.de
+$boost,site=bundesbank.de
+$boost,site=bundesfinanzhof.de
+$boost,site=bundesfinanzministerium.de
+$boost,site=bundesgerichtshof.de
+$boost,site=bundesgesundheitsministerium.de
+$boost,site=bundesjustizamt.de
+$boost,site=bundeskartellamt.de
+$boost,site=bundesnetzagentur.de
+$boost,site=bundespatentgericht.de
+$boost,site=bundespraesident.de
+$boost,site=bundesrat.de
+$boost,site=bundesrechnungshof.de
+$boost,site=bundesregierung.de
+$boost,site=bundestag.de
+$boost,site=bundesverfassungsgericht.de
+$boost,site=bundeswahlleiterin.de
+$boost,site=bundeswirtschaftsministerium.de
+$boost,site=bva.bund.de
+$boost,site=bverwg.de
+$boost,site=bvl.bund.de
+$boost,site=destatis.de
+$boost,site=deutsche-finanzagentur.de
+$boost,site=dpma.de
+$boost,site=generalbundesanwalt.de
+$boost,site=hamburg.de
+$boost,site=hessen.de
+$boost,site=land.nrw
+$boost,site=niedersachsen.de
+$boost,site=pei.de
+$boost,site=ptb.de
+$boost,site=regierung-mv.de
+$boost,site=rki.de
+$boost,site=rlp.de
+$boost,site=saarland.de
+$boost,site=sachsen-anhalt.de
+$boost,site=sachsen.de
+$boost,site=schleswig-holstein.de
+$boost,site=thueringen.de
+$boost,site=thw.de
+$boost,site=umweltbundesamt.de
+$boost,site=zoll.de

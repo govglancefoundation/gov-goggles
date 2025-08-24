@@ -1,0 +1,82 @@
+! name: Italy Government
+! description: Exclusively ranks official Italy government websites
+! public: true
+! author: Gov Glance Foundation
+! version: 1.0
+! homepage: https://github.com/govglancefoundation/gov-goggles
+! license: CC0
+! generated: 2025-08-24 14:12:38
+! total_domains: 68
+
+! Discard all domains except those explicitly boosted below
+$discard
+
+! Italy Government domains
+$boost,site=adm.gov.it
+$boost,site=agcm.it
+$boost,site=agcom.it
+$boost,site=agenziaentrate.gov.it
+$boost,site=agid.gov.it
+$boost,site=aifa.gov.it
+$boost,site=anticorruzione.it
+$boost,site=arera.it
+$boost,site=asi.it
+$boost,site=autorita-trasporti.it
+$boost,site=bancaditalia.it
+$boost,site=camera.it
+$boost,site=carabinieri.it
+$boost,site=cnr.it
+$boost,site=consob.it
+$boost,site=corteconti.it
+$boost,site=cortecostituzionale.it
+$boost,site=cortedicassazione.it
+$boost,site=cultura.gov.it
+$boost,site=difesa.it
+$boost,site=esteri.it
+$boost,site=garanteprivacy.it
+$boost,site=gdf.gov.it
+$boost,site=giustizia-amministrativa.it
+$boost,site=giustizia.it
+$boost,site=governo.it
+$boost,site=inail.it
+$boost,site=inps.it
+$boost,site=interno.gov.it
+$boost,site=iss.it
+$boost,site=istat.it
+$boost,site=lavoro.gov.it
+$boost,site=masaf.gov.it
+$boost,site=mase.gov.it
+$boost,site=mef.gov.it
+$boost,site=mim.gov.it
+$boost,site=mimit.gov.it
+$boost,site=ministeroturismo.gov.it
+$boost,site=mit.gov.it
+$boost,site=mur.gov.it
+$boost,site=parlamento.it
+$boost,site=poliziadistato.it
+$boost,site=protezionecivile.gov.it
+$boost,site=provincia.tn.it
+$boost,site=quirinale.it
+$boost,site=rai.it
+$boost,site=regione.abruzzo.it
+$boost,site=regione.basilicata.it
+$boost,site=regione.calabria.it
+$boost,site=regione.campania.it
+$boost,site=regione.emilia-romagna.it
+$boost,site=regione.fvg.it
+$boost,site=regione.lazio.it
+$boost,site=regione.liguria.it
+$boost,site=regione.lombardia.it
+$boost,site=regione.marche.it
+$boost,site=regione.molise.it
+$boost,site=regione.piemonte.it
+$boost,site=regione.puglia.it
+$boost,site=regione.sardegna.it
+$boost,site=regione.sicilia.it
+$boost,site=regione.toscana.it
+$boost,site=regione.umbria.it
+$boost,site=regione.vda.it
+$boost,site=regione.veneto.it
+$boost,site=salute.gov.it
+$boost,site=senato.it
+$boost,site=vigilfuoco.it

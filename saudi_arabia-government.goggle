@@ -1,0 +1,100 @@
+! name: Saudi Arabia Government
+! description: Exclusively ranks official Saudi Arabia government websites
+! public: true
+! author: Gov Glance Foundation
+! version: 1.0
+! homepage: https://github.com/govglancefoundation/gov-goggles
+! license: CC0
+! generated: 2025-08-24 14:12:38
+! total_domains: 86
+
+! Discard all domains except those explicitly boosted below
+$discard
+
+! Saudi Arabia Government domains
+$boost,site=absher.sa
+$boost,site=alriyadh.gov.sa
+$boost,site=amana-md.gov.sa
+$boost,site=balady.gov.sa
+$boost,site=bc.gov.sa
+$boost,site=boe.gov.sa
+$boost,site=bog.gov.sa
+$boost,site=cma.org.sa
+$boost,site=cst.gov.sa
+$boost,site=dammam.gov.sa
+$boost,site=dga.gov.sa
+$boost,site=eec.gov.sa
+$boost,site=gaca.gov.sa
+$boost,site=haj.gov.sa
+$boost,site=hrc.gov.sa
+$boost,site=hrsd.gov.sa
+$boost,site=imamu.edu.sa
+$boost,site=investsaudi.sa
+$boost,site=iu.edu.sa
+$boost,site=jeddah.gov.sa
+$boost,site=kau.edu.sa
+$boost,site=kfafh.med.sa
+$boost,site=kfmc.med.sa
+$boost,site=kfshrc.edu.sa
+$boost,site=kfu.edu.sa
+$boost,site=kfupm.edu.sa
+$boost,site=kku.edu.sa
+$boost,site=ksau-hs.edu.sa
+$boost,site=ksrelief.org
+$boost,site=ksu.edu.sa
+$boost,site=makkah.gov.sa
+$boost,site=mc.gov.sa
+$boost,site=mcit.gov.sa
+$boost,site=mcs.gov.sa
+$boost,site=media.gov.sa
+$boost,site=mewa.gov.sa
+$boost,site=mim.gov.sa
+$boost,site=misa.gov.sa
+$boost,site=moc.gov.sa
+$boost,site=mod.gov.sa
+$boost,site=moe.gov.sa
+$boost,site=moenergy.gov.sa
+$boost,site=mof.gov.sa
+$boost,site=mofa.gov.sa
+$boost,site=moh.gov.sa
+$boost,site=moi.gov.sa
+$boost,site=moia.gov.sa
+$boost,site=moj.gov.sa
+$boost,site=momah.gov.sa
+$boost,site=mot.gov.sa
+$boost,site=ms.gov.sa
+$boost,site=mt.gov.sa
+$boost,site=muqeem.sa
+$boost,site=my.gov.sa
+$boost,site=najiz.sa
+$boost,site=nazaha.gov.sa
+$boost,site=nca.gov.sa
+$boost,site=neom.com
+$boost,site=ngha.med.sa
+$boost,site=nusuk.sa
+$boost,site=pif.gov.sa
+$boost,site=portal.etimad.sa
+$boost,site=qiwa.sa
+$boost,site=rcjy.gov.sa
+$boost,site=rcrc.gov.sa
+$boost,site=rcu.gov.sa
+$boost,site=sama.gov.sa
+$boost,site=saso.gov.sa
+$boost,site=scfhs.org.sa
+$boost,site=sdaia.gov.sa
+$boost,site=seu.edu.sa
+$boost,site=sfda.gov.sa
+$boost,site=shc.gov.sa
+$boost,site=shura.gov.sa
+$boost,site=snih.gov.sa
+$boost,site=spa.gov.sa
+$boost,site=sta.gov.sa
+$boost,site=stats.gov.sa
+$boost,site=tahaqaq.gov.sa
+$boost,site=tawasol.royalcourt.gov.sa
+$boost,site=tvtc.gov.sa
+$boost,site=uj.edu.sa
+$boost,site=uqu.edu.sa
+$boost,site=vision2030.gov.sa
+$boost,site=visitsaudi.com
+$boost,site=zatca.gov.sa

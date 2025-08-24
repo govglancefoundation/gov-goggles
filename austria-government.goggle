@@ -1,0 +1,95 @@
+! name: Austria Government
+! description: Exclusively ranks official Austria government websites
+! public: true
+! author: Gov Glance Foundation
+! version: 1.0
+! homepage: https://github.com/govglancefoundation/gov-goggles
+! license: CC0
+! generated: 2025-08-24 14:12:38
+! total_domains: 81
+
+! Discard all domains except those explicitly boosted below
+$discard
+
+! Austria Government domains
+$boost,site=ams.at
+$boost,site=apps.bgld.gv.at
+$boost,site=asfinag.at
+$boost,site=auva.at
+$boost,site=baden.at
+$boost,site=bfg.gv.at
+$boost,site=bildung-ktn.gv.at
+$boost,site=bildung-vbg.gv.at
+$boost,site=bmb.gv.at
+$boost,site=bmeia.gv.at
+$boost,site=bmf.gv.at
+$boost,site=bmfwf.gv.at
+$boost,site=bmi.gv.at
+$boost,site=bmimi.gv.at
+$boost,site=bmj.gv.at
+$boost,site=bmluk.gv.at
+$boost,site=bmlv.gv.at
+$boost,site=bmwet.gv.at
+$boost,site=bmwkms.gv.at
+$boost,site=bregenz.gv.at
+$boost,site=brz.gv.at
+$boost,site=bundesheer.at
+$boost,site=bundeskanzleramt.gv.at
+$boost,site=bundespraesident.at
+$boost,site=burgenland.at
+$boost,site=bvaeb.at
+$boost,site=bvwg.gv.at
+$boost,site=bwb.gv.at
+$boost,site=data-protection-authority.gv.at
+$boost,site=data.statistik.gv.at
+$boost,site=data.steiermark.at
+$boost,site=data.vorarlberg.gv.at
+$boost,site=dornbirn.at
+$boost,site=dsb.gv.at
+$boost,site=e-control.at
+$boost,site=feldkirch.at
+$boost,site=ffg.at
+$boost,site=fma.gv.at
+$boost,site=fwf.ac.at
+$boost,site=geodaten.bgld.gv.at
+$boost,site=graz.at
+$boost,site=innsbruck.gv.at
+$boost,site=klagenfurt.at
+$boost,site=klosterneuburg.at
+$boost,site=ktn.gv.at
+$boost,site=land-oberoesterreich.gv.at
+$boost,site=leonding.at
+$boost,site=linz.at
+$boost,site=lustenau.at
+$boost,site=migration.gv.at
+$boost,site=noe-landtag.gv.at
+$boost,site=noe.gv.at
+$boost,site=oeaw.ac.at
+$boost,site=oegk.at
+$boost,site=oesta.gv.at
+$boost,site=oesterreich.gv.at
+$boost,site=ogh.gv.at
+$boost,site=parlament.gv.at
+$boost,site=pv.at
+$boost,site=rechnungshof.gv.at
+$boost,site=rtr.at
+$boost,site=salzburg.gv.at
+$boost,site=sozialministerium.gv.at
+$boost,site=sozialversicherung.at
+$boost,site=st-poelten.at
+$boost,site=stadt-salzburg.at
+$boost,site=statistik.at
+$boost,site=statistik.gv.at
+$boost,site=steyr.gv.at
+$boost,site=svs.at
+$boost,site=tirol.gv.at
+$boost,site=umweltbundesamt.at
+$boost,site=verwaltung.steiermark.at
+$boost,site=vfgh.gv.at
+$boost,site=villach.at
+$boost,site=volksanwaltschaft.gv.at
+$boost,site=vorarlberg.at
+$boost,site=vwgh.gv.at
+$boost,site=wels.gv.at
+$boost,site=wien.gv.at
+$boost,site=wiener-neustadt.at
